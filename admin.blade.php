@@ -43,3 +43,17 @@
             {{-- The extra null row is the "add new product" form --}}
             @foreach ($products->concat([null]) as $p)
                 <tr>
+ <td>
+                        <form method="post" action="/admin/products{{ $p ? '/'.$p->id : '' }}"
+                              enctype="multipart/form-data" class="d-flex gap-2">
+                            @csrf
+                            <input name="name" value="{{ $p?->name }}" placeholder="New product"
+                                   class="form-control form-control-sm" required>
+                            <input name="price" type="number" step="0.01" value="{{ $p?->price }}" placeholder="Price"
+                                   class="form-control form-control-sm" required>
+                            <input name="stock" type="number" value="{{ $p?->stock }}" placeholder="Stock"
+                                   class="form-control form-control-sm" required>
+                            <input name="image" type="file" accept="image/*" class="form-control form-control-sm">
+                            <button class="btn btn-sm btn-outline-secondary">{{ $p ? 'Save' : 'Add' }}</button>
+                        </form>
+                    </td>
