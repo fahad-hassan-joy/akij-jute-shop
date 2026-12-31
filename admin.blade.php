@@ -136,3 +136,6 @@
             @endforeach
         </table>
     </div>
+
+    {{ $orders->links() }}
+@endsection
