@@ -17,3 +17,14 @@
         </label>
         <button class="btn btn-dark">Download sales PDF</button>
     </form>
+{{-- Sales summary --}}
+    <div class="row g-3 mb-4">
+        @foreach (['Today' => $today, 'This month' => $month, 'All time' => $all] as $label => $amount)
+            <div class="col-md-4">
+                <div class="box p-3">
+                    {{ $label }} sales
+                    <div class="h4 mb-0">৳{{ number_format($amount, 2) }}</div>
+                </div>
+            </div>
+        @endforeach
+    </div>
