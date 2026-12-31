@@ -1,17 +1,4 @@
 
-    <h2 class="h5">Product sales report</h2>
-    <table class="table box">
-        <tr>
-            <th>Product</th>
-            <th>Sold</th>
-            <th>Amount</th>
-        </tr>
-        @forelse ($report as $r)
-            <tr>
-                <td>{{ $r->name }}</td>
-                <td>{{ $r->qty }}</td>
-                <td>৳{{ number_format($r->amount, 2) }}</td>
-            </tr>
         @empty
             <tr>
                 <td colspan="3">No sales yet</td>
