@@ -49,3 +49,8 @@ Dhaka-1208, Bangladesh';
                 </ul>
             </div>
         </div>
+<div class="bottom py-3">
+            <small>&copy; {{ date('Y') }} Akij Jute Shop. All rights reserved.</small>
+        </div>
+    </div>
+</footer>
