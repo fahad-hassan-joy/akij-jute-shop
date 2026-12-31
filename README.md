@@ -61,7 +61,7 @@ public/products/        Product pictures
 ![Admin dashboard](4-admin-dashboard.png)
 
 ### Product Management
-![Admin products page](screenshots/5-admin-products.png)
+![Admin products page](5-admin-products.png)
 
 ### Counter Sale (POS)
 ![Counter sale page](screenshots/6-counter-sale.png)
