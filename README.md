@@ -46,7 +46,25 @@ resources/views/        Blade pages (admin/ and pdf/)
 routes/web.php          All URLs
 public/products/        Product pictures
 ```
+## Screenshots
 
+### Shop
+![Shop page](screenshots/1-shop.png)
+
+### Product Details
+![Product details page](screenshots/2-product.png)
+
+### Cart and Checkout
+![Cart and checkout page](screenshots/3-cart.png)
+
+### Admin Dashboard
+![Admin dashboard](screenshots/4-admin-dashboard.png)
+
+### Product Management
+![Admin products page](screenshots/5-admin-products.png)
+
+### Counter Sale (POS)
+![Counter sale page](screenshots/6-counter-sale.png)
 ## 🚀 Run the Project
 
 ```bash
