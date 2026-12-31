@@ -33,3 +33,13 @@
     <form id="pos" method="post" action="/admin/pos">
         @csrf
     </form>
+<div class="table-responsive">
+        <table class="table box align-middle">
+            <tr>
+                <th>Product (name, price, stock, image)</th>
+                <th>Status</th>
+                <th>Sell qty</th>
+            </tr>
+            {{-- The extra null row is the "add new product" form --}}
+            @foreach ($products->concat([null]) as $p)
+                <tr>
