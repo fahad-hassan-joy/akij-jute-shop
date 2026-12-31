@@ -121,3 +121,18 @@
                         <small>{{ $o->phone }} {{ $o->address }}</small>
                     </td>
                     <td>
+@foreach ($o->items as $item)
+                            {{ $item->name }} × {{ $item->qty }}<br>
+                        @endforeach
+                    </td>
+                    <td>৳{{ $o->total }}</td>
+                    <td>
+                        {{ $o->status }}
+                        @if ($o->status === 'paid')
+                            <br><a target="_blank" href="/order/{{ $o->order_no }}/pdf">Receipt</a>
+                        @endif
+                    </td>
+                </tr>
+            @endforeach
+        </table>
+    </div>
