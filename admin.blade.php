@@ -1,17 +1,6 @@
 
  
-                    </td>
-                    <td>
-                        @if ($p)
-                            @if ($p->stock <= 0)
-                                <span class="badge text-bg-danger">Stock out</span>
-                            @elseif ($p->stock <= 5)
-                                <span class="badge text-bg-warning">Low stock</span>
-                            @else
-                                <span class="badge text-bg-success">In stock</span>
-                            @endif
-                        @endif
-                    </td>
+             
                     <td>
                         @if ($p)
                             <input form="pos" name="qty[{{ $p->id }}]" type="number" min="0" max="{{ $p->stock }}"
