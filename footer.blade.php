@@ -17,3 +17,17 @@ Dhaka-1208, Bangladesh';
     .site-footer a:hover { color: #fff; transform: translateX(5px); }
     .site-footer .bottom { border-top: 1px solid rgba(255, 255, 255, .15); }
 </style>
+<footer class="site-footer pt-5">
+    <div class="container">
+        <div class="row g-4 pb-4">
+            <div class="col-md-4">
+                <h4 class="fw-bold text-white">Akij Jute Shop</h4>
+                <p class="pe-md-4 mt-3">Everyday products made from natural jute, chosen for quality and made to last.</p>
+            </div>
+            <div class="col-6 col-md-2">
+                <h6>Quick Links</h6>
+                <ul class="list-unstyled">
+                    <li><a href="/">Home</a></li>
+                    <li><a href="/cart">Cart</a></li>
+                    <li><a href="/my-orders">My orders</a></li>
+                </ul>
