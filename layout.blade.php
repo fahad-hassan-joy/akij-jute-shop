@@ -61,4 +61,28 @@
                         @csrf
                         <button class="btn btn-sm btn-outline-light ms-2">Log out</button>
                     </form>
+                @else
+                    <a class="btn btn-sm btn-warning ms-2" href="/login">Log in</a>
+                @endauth
+            </div>
+        </div>
+    </nav>
 
+    <main class="container pb-5 flex-grow-1">
+        @if (session('ok'))
+            <div class="alert alert-success">{{ session('ok') }}</div>
+        @endif
+        @if ($errors->any())
+            <div class="alert alert-danger">{{ $errors->first() }}</div>
+        @endif
+        @yield('body')
+    </main>
+
+    @unless (request()->is('login', 'register'))
+        @include('footer')
+    @endunless
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    @stack('js')
+</body>
+</html>
