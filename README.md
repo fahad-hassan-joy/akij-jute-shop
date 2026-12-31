@@ -49,7 +49,7 @@ public/products/        Product pictures
 ## Screenshots
 
 ### Shop
-![Shop page](screenshots/1-shop.png)
+![Shop page](1-shop.png)
 
 ### Product Details
 ![Product details page](screenshots/2-product.png)
