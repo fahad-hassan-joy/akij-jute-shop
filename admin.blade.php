@@ -87,3 +87,15 @@
             <th>Sold</th>
             <th>Amount</th>
         </tr>
+@forelse ($report as $r)
+            <tr>
+                <td>{{ $r->name }}</td>
+                <td>{{ $r->qty }}</td>
+                <td>৳{{ number_format($r->amount, 2) }}</td>
+            </tr>
+        @empty
+            <tr>
+                <td colspan="3">No sales yet</td>
+            </tr>
+        @endforelse
+    </table>
