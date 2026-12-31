@@ -1,6 +1,5 @@
 
-4. Add to .env: APP_TIMEZONE, SSLC_STORE_ID, SSLC_STORE_PASSWORD, SSLC_SANDBOX=true
-5. In config/app.php: 'timezone' => env('APP_TIMEZONE', 'UTC'),
+4. Add to .env: APP_
 6. php artisan migrate --seed
 7. php artisan serve
 
