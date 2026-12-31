@@ -19,3 +19,8 @@
         <button class="btn btn-dark w-100">{{ $reg ? 'Create account' : 'Log in' }}</button>
 
         <p class="mt-3 mb-0 text-center">
+<a href="{{ $reg ? '/login' : '/register' }}">{{ $reg ? 'Log in' : 'Create account' }}</a>
+        </p>
+    </form>
+    </div>
+@endsection
