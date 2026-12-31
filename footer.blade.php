@@ -31,3 +31,12 @@ Dhaka-1208, Bangladesh';
                     <li><a href="/cart">Cart</a></li>
                     <li><a href="/my-orders">My orders</a></li>
                 </ul>
+</div>
+            <div class="col-6 col-md-3">
+                <h6>Categories</h6>
+                <ul class="list-unstyled">
+                    @foreach (\App\Models\Category::orderBy('name')->get() as $category)
+                        <li><a href="/?category={{ $category->id }}">{{ $category->name }}</a></li>
+                    @endforeach
+                </ul>
+            </div>
