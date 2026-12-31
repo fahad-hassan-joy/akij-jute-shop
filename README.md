@@ -52,7 +52,7 @@ public/products/        Product pictures
 ![Shop page](1-shop.png)
 
 ### Product Details
-![Product details page](screenshots/2-product.png)
+![Product details page](2-product.png)
 
 ### Cart and Checkout
 ![Cart and checkout page](screenshots/3-cart.png)
