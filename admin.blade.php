@@ -69,3 +69,13 @@
                         @endif
                     </td>
                     <td>
+ @if ($p)
+                            <input form="pos" name="qty[{{ $p->id }}]" type="number" min="0" max="{{ $p->stock }}"
+                                   class="form-control form-control-sm" style="width: 80px">
+                        @endif
+                    </td>
+                </tr>
+            @endforeach
+        </table>
+    </div>
+    <button form="pos" class="btn btn-dark mb-4">Complete cash sale</button>
