@@ -28,3 +28,8 @@
             </div>
         @endforeach
     </div>
+{{-- Stock and POS --}}
+    <h2 class="h5">Stock and counter sale (POS)</h2>
+    <form id="pos" method="post" action="/admin/pos">
+        @csrf
+    </form>
