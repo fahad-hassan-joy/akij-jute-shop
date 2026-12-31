@@ -79,3 +79,11 @@
         </table>
     </div>
     <button form="pos" class="btn btn-dark mb-4">Complete cash sale</button>
+{{-- Product report --}}
+    <h2 class="h5">Product sales report</h2>
+    <table class="table box">
+        <tr>
+            <th>Product</th>
+            <th>Sold</th>
+            <th>Amount</th>
+        </tr>
