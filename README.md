@@ -58,7 +58,7 @@ public/products/        Product pictures
 ![Cart and checkout page](3-cart.png)
 
 ### Admin Dashboard
-![Admin dashboard](screenshots/4-admin-dashboard.png)
+![Admin dashboard](4-admin-dashboard.png)
 
 ### Product Management
 ![Admin products page](screenshots/5-admin-products.png)
