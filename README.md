@@ -65,6 +65,7 @@ public/products/        Product pictures
 
 ### Counter Sale (POS)
 ![Counter sale page](6-counter-sale.png)
+
 ## 🚀 Run the Project
 
 ```bash
