@@ -1,26 +1,29 @@
-@extends('admin.layout')
+@extends('layout')
 
-@section('content')
+@section('body')
+    <h1 class="h4">My orders</h1>
+    <a class="btn btn-sm btn-outline-secondary mb-3" href="/my-orders/pdf">Download purchase history (PDF)</a>
+
     <table class="table box">
-        <tr><th>Order ID</th><th>Customer</th><th>Items</th><th>Total</th><th>Status</th></tr>
-        @foreach ($orders as $o)
+        <tr>
+            <th>Order ID</th>
+            <th>Total</th>
+            <th>Status</th>
+            <th>Date</th>
+        </tr>
+        @forelse ($orders as $o)
             <tr>
-                <td>{{ $o->order_no }}<br><small>{{ $o->created_at->format('d M, h:i A') }}</small></td>
-                <td>{{ $o->method === 'cash' ? 'Counter sale' : ($o->customer_name ?? $o->user->name) }}<br><small>{{ $o->phone }} {{ $o->alt_phone }}<br>{{ $o->address }}</small></td>
-                <td>
-                    @foreach ($o->items as $item)
-                        {{ $item->name }} × {{ $item->qty }}<br>
-                    @endforeach
-                </td>
+                <td><a class="fw-semibold" href="/order/{{ $o->order_no }}">{{ $o->order_no }}</a></td>
                 <td>৳{{ $o->total }}</td>
-                <td>
-                    <span class="badge {{ $o->status === 'paid' ? 'text-bg-success' : 'text-bg-secondary' }}">{{ ucfirst($o->status) }}</span>
-                    @if ($o->status === 'paid')
-                        <br><a target="_blank" href="/order/{{ $o->order_no }}/pdf">Receipt</a>
-                    @endif
-                </td>
+                <td><span class="badge {{ $o->status === 'paid' ? 'text-bg-success' : 'text-bg-secondary' }}">{{ ucfirst($o->status) }}</span></td>
+                <td>{{ $o->created_at->format('d M Y') }}</td>
             </tr>
-        @endforeach
+        @empty
+            <tr>
+                <td colspan="4">No orders yet</td>
+            </tr>
+        @endforelse
     </table>
+
     {{ $orders->links() }}
 @endsection
