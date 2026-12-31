@@ -1,15 +1,4 @@
 
-            To
-            <input type="date" name="to" value="{{ today()->toDateString() }}" class="form-control" required>
-        </label>
-   
-    </div>
-
-    {{-- Stock and POS --}}
-    <h2 class="h5">Stock and counter sale (POS)</h2>
-    <form id="pos" method="post" action="/admin/pos">
-        @csrf
-    </form>
 
     <div class="table-responsive">
         <table class="table box align-middle">
