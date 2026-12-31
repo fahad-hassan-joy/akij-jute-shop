@@ -40,3 +40,12 @@ Dhaka-1208, Bangladesh';
                     @endforeach
                 </ul>
             </div>
+<div class="col-md-3">
+                <h6>Contact Info</h6>
+                <ul class="list-unstyled">
+                    <li>{{ $address }}</li>
+                    <li>{{ $phone }}</li>
+                    <li>{{ $email }}</li>
+                </ul>
+            </div>
+        </div>
