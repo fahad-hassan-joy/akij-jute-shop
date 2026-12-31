@@ -114,19 +114,4 @@
                 <th>Items</th>
                 <th>Total</th>
                 <th>Status</th>
-            </tr>
-            @foreach ($orders as $o)
-                <tr>
-                    <td>
-                        {{ $o->order_no }}<br>
-                        <small>{{ $o->created_at->format('d M, h:i A') }}</small>
-                    </td>
-                    <td>
-                        {{ $o->method === 'cash' ? 'Counter sale' : $o->user->name }}<br>
-                        <small>{{ $o->phone }} {{ $o->address }}</small>
-                    </td>
-                    <td>
-                        @foreach ($o->items as $item)
-                            {{ $item->name }} × {{ $item->qty }}<br>
-                        @endforeach
-               
+       
