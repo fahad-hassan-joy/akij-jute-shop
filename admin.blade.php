@@ -1,17 +1,4 @@
-@extends('layout')
 
-@section('body')
-    @if (session('receipt'))
-        <a class="btn btn-dark mb-3" target="_blank" href="/order/{{ session('receipt') }}/pdf">Print receipt</a>
-    @endif
-
-    {{-- Sales report download --}}
-    <form action="/admin/report" class="box p-3 mb-3 d-flex flex-wrap gap-2 align-items-end">
-        <label>
-            From
-            <input type="date" name="from" value="{{ now()->startOfMonth()->toDateString() }}" class="form-control" required>
-        </label>
-        <label>
             To
             <input type="date" name="to" value="{{ today()->toDateString() }}" class="form-control" required>
         </label>
